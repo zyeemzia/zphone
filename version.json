@@ -1,11 +1,11 @@
 {
- "version": "2.0.1",
+ "version": "2.1.0",
  "url": "https://zphone.zyeemzia.com/download/ZPhone-Setup.exe",
- "sha256": "c187ad7e72be170d710aac7bf12555ed46dbe84036346996a83e70d6d89f228b",
- "size": 852992,
+ "sha256": "6fbc26310ce718bcd5d2f42b6661cf09146b43f716bbc71316fbfd0e45f06dce",
+ "size": 871424,
  "apk": "https://zphone.zyeemzia.com/download/ZPhone.apk",
- "apk_sha256": "54ab8946a558646aeadccbc9b27cab262ac7d57a72c230bd72bf3c021a286e67",
- "notes": "Faster update checks",
+ "apk_sha256": "e23906805e4d0c103a6ba53b1eea8274d7cfbd0d83025ba6a596ca63f57bc31d",
+ "notes": "Live location, Delete for me &amp; call ringtones",
  "page": "https://zphone.zyeemzia.com/#download",
  "copyright": "Copyright © ZyeemZia"
 }
