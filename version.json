@@ -1,11 +1,11 @@
 {
- "version": "1.8.0",
+ "version": "1.9.0",
  "url": "https://zphone.zyeemzia.com/download/ZPhone-Setup.exe",
- "sha256": "9d2b5e23ddad449fa1a3649ae3e1e13df267006d910a1a4c160f0e8de87d07f5",
- "size": 826880,
+ "sha256": "d00bc607a977ee19c466eba3b543d5fad75bb67ccb9e3b00a81a6c6f0aac4dd2",
+ "size": 838656,
  "apk": "https://zphone.zyeemzia.com/download/ZPhone.apk",
- "apk_sha256": "7cf98b7e8da83140c6b5e892583cb561dde8117a2c152886a0e5666d84cbfefa",
- "notes": "Disappearing messages, better calls, self-updates",
+ "apk_sha256": "9724a8dbf4944f50988dcce47a5dac0aaec099e160ce34ad57ee021bbe980f2c",
+ "notes": "Call recording",
  "page": "https://zphone.zyeemzia.com/#download",
  "copyright": "Copyright © ZyeemZia"
 }
