@@ -1,0 +1,10 @@
+{
+ "version": "1.0.0",
+ "url": "https://zphone.zyeemzia.com/download/ZPhone-Setup.exe",
+ "sha256": "3d673d717410bf3b766d11fe6c45f701515ff024d66522146ac0bfa4e0147fa7",
+ "size": 764928,
+ "apk": "https://zphone.zyeemzia.com/download/ZPhone.apk",
+ "apk_sha256": "235a380b59b5a1a9172663b7badc6003574788ad059939ab51e0910a507237cc",
+ "page": "https://zphone.zyeemzia.com/#download",
+ "copyright": "Copyright © ZyeemZia"
+}
