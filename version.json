@@ -1,11 +1,11 @@
 {
- "version": "2.4.2",
+ "version": "2.5.0",
  "url": "https://zphone.zyeemzia.com/download/ZPhone-Setup.exe",
- "sha256": "9f413262ba02a44cfdb42079ea2658ff08774575ebae66f5357bf8febf40acd7",
- "size": 924160,
+ "sha256": "3ed5cfd14c069f6d2b4450fedd42066058a87565efbcf5aaf5ce9dfcdc2ab4d9",
+ "size": 925696,
  "apk": "https://zphone.zyeemzia.com/download/ZPhone.apk",
- "apk_sha256": "97eb57246a8808b9a2cb97e2fa1d6fe3e96b0db236edccaf4d8fb81382abf2fb",
- "notes": "Status & stability fixes",
+ "apk_sha256": "d4a649f52f9a0433934692570e62566666ad8ceea1fa9e20481ec7283b72f983",
+ "notes": "✨ Auto internet: saves data",
  "page": "https://zphone.zyeemzia.com/#download",
  "copyright": "Copyright © ZyeemZia"
 }
