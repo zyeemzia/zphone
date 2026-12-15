@@ -1,11 +1,11 @@
 {
- "version": "2.4.0",
+ "version": "2.4.1",
  "url": "https://zphone.zyeemzia.com/download/ZPhone-Setup.exe",
- "sha256": "7cce6e4d82f207fc9636a21b8020a78ebe0d4021b6a6ede712219389ed11d889",
- "size": 922112,
+ "sha256": "c1409226ce3706c4ee5d075bd062f85b8efbc1e95add9f887042cc890289c571",
+ "size": 923648,
  "apk": "https://zphone.zyeemzia.com/download/ZPhone.apk",
- "apk_sha256": "9107dd262231fc9a474dc94d88a2e056f8543076986f8de1558665d049c64aa7",
- "notes": "Voice &amp; video status updates",
+ "apk_sha256": "bc40b7fbbd55793dabcf385c3f13164c604bd5c22d0aee8d315e7e7c0a23dc64",
+ "notes": "Smarter updates & polish",
  "page": "https://zphone.zyeemzia.com/#download",
  "copyright": "Copyright © ZyeemZia"
 }
