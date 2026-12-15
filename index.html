@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ZPhone · Offline messenger with calls for Windows and Android · ZyeemZia</title>
-<meta name="description" content="ZPhone by ZyeemZia: chat, send photos, videos, files and voice notes, and make audio and video calls between Windows PCs and Android phones over Wi-Fi or a hotspot, with no internet. End-to-end encrypted. Online mode works from anywhere.">
+<meta name="description" content="ZPhone by ZyeemZia: chat, send photos, videos, files and voice notes, and make audio and video calls between Windows PCs and Android phones over Wi-Fi or a hotspot, with no internet. End-to-end encrypted. Smart Auto internet reaches friends anywhere, only when they are not nearby.">
 <meta name="theme-color" id="tc" content="#f4f6fc">
 <link rel="canonical" href="https://zphone.zyeemzia.com/">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -141,7 +141,7 @@ section[id]{scroll-margin-top:74px}
 }
 .os-note{display:none;margin-top:10px;padding:10px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-size:14.5px;color:var(--sub)}
 </style>
-<style>.gallery{display:grid;grid-template-columns:2fr 1fr;gap:18px;align-items:start}.gallery img{width:100%;border:1px solid var(--line);box-shadow:var(--shadow);cursor:zoom-in}.gallery .ph{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:820px){.gallery{grid-template-columns:1fr}}
+<style>.gallery{display:grid;grid-template-columns:2fr 1fr;gap:18px;align-items:start}.gallery img{width:100%;border:1px solid var(--line);box-shadow:var(--shadow);cursor:zoom-in}.gallery .ph{display:grid;grid-template-columns:1fr 1fr;gap:12px}.gallery>img{max-height:none}@media(max-width:820px){.gallery{grid-template-columns:1fr}}
 .steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}.steps .card:before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#141a3a;font-weight:800;margin-bottom:8px}</style>
 <script>(function(){var t=localStorage.getItem('zp-theme')||'light';document.documentElement.dataset.theme=t;document.getElementById('tc').content=t==='light'?'#f4f6fc':'#070a1f'})()</script>
 </head>
@@ -149,7 +149,7 @@ section[id]{scroll-margin-top:74px}
 <header><div class="wrap">
   <a class="brand" href="/"><img src="/img/icon-192.png" alt="ZPhone logo" width="36" height="36"><span>Z<b>Phone</b></span></a>
   <nav class="top"><a class="hide" href="#features">Features</a><a class="hide" href="#how">How it works</a><a class="hide" href="#security">Security</a><a class="hide" href="#faq">FAQ</a>
-  <a class="btn dl-mini" href="#download">Download</a><button class="tbtn" id="theme" aria-label="Switch theme">🌓</button></nav>
+  <a class="btn dl-mini" href="#download">Download</a><button class="tbtn" id="theme" aria-label="Switch light or dark theme" title="Light / dark"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 14.6A8.6 8.6 0 0 1 9.4 3.8a8.6 8.6 0 1 0 10.8 10.8z" fill="currentColor"/></svg></button></nav>
 </div></header>
 
 <section class="hero"><div class="wrap">
@@ -191,7 +191,7 @@ section[id]{scroll-margin-top:74px}
 
 <section class="alt" id="screens"><div class="wrap">
   <div class="sec-h reveal"><span class="eyebrow">Screenshots</span><h2>Light and dark, PC and phone</h2></div>
-  <div class="gallery reveal"><img src="/img/pc-dark.jpg" alt="ZPhone on Windows, dark theme" width="1200" height="940" loading="lazy"><div class="ph"><img src="/img/phone-list.jpg" alt="ZPhone chats on Android" loading="lazy"><img src="/img/phone-status.jpg" alt="Status updates on Android" loading="lazy"></div></div>
+  <div class="gallery reveal"><img src="/img/pc-dark.jpg" alt="ZPhone on Windows, dark theme" width="1200" height="940" loading="lazy"><div class="ph"><img src="/img/phone-list.jpg" alt="ZPhone chats and status updates on Android" loading="lazy"><img src="/img/phone-group.jpg" alt="A family group chat on Android" loading="lazy"></div></div>
 </div></section>
 
 <section id="security"><div class="wrap">
@@ -199,7 +199,7 @@ section[id]{scroll-margin-top:74px}
   <div class="grid">
     <div class="card reveal"><h3>PIN pairing (SPAKE2)</h3><p>Pairing uses a password-authenticated key exchange: the PIN proves it's really your device, and nobody listening can guess it offline. Each pair of devices gets its own key.</p></div>
     <div class="card reveal"><h3>Every message sealed</h3><p>AES-256 encryption plus an HMAC-SHA256 check on every message, file chunk and call packet. Tampered or replayed data is dropped.</p></div>
-    <div class="card reveal"><h3>No server, no account</h3><p>No phone number, no sign-up. Chats live only on your devices. Online mode only ever carries sealed bytes.</p></div>
+    <div class="card reveal"><h3>No server, no account</h3><p>No phone number, no sign-up. Chats live only on your devices. When you are far apart, the internet only ever carries sealed bytes.</p></div>
   </div>
 </div></section>
 
@@ -252,7 +252,7 @@ section[id]{scroll-margin-top:74px}
   <div class="sec-h reveal"><span class="eyebrow">FAQ</span><h2>Questions</h2></div>
   <div class="faq">
     <details class="reveal"><summary>Does it really work without internet?</summary><p>Yes. Devices talk directly over your Wi-Fi or a hotspot. A phone's hotspot works even with mobile data off.</p></details>
-    <details class="reveal"><summary>How does online mode work?</summary><p>Internet mode is on by default, so there is nothing to set up: pair with an invite code and chat or call from anywhere. Calls connect device to device when the networks allow it; otherwise ZyeemZia passes along sealed bytes it cannot read. Everything stays end-to-end encrypted.</p></details>
+    <details class="reveal"><summary>How does Auto internet work?</summary><p>It is on by default, so there is nothing to set up. On the same Wi-Fi or hotspot ZPhone talks direct and uses no internet; when a contact is away, it connects through the internet only for them. Pair with an invite code (it works while the pair screen is open, and 10 minutes after) and chat or call from anywhere. In ⚙️ Settings you can also pick Always on or Off. Calls connect device to device when the networks allow it; otherwise ZyeemZia passes along sealed bytes it cannot read. Everything stays end-to-end encrypted.</p></details>
     <details class="reveal"><summary>Is there an iPhone or Mac version?</summary><p>Not yet. ZPhone runs on Windows and Android.</p></details>
     <details class="reveal"><summary>Where are my chats stored?</summary><p>Only on your devices. On Windows in your user profile (AppData\Roaming\ZPhone); on Android inside the app.</p></details>
     <details class="reveal"><summary>Group calls?</summary><p>Yes. Tap 📞 or 🎥 in any group to call everyone, in voice or video. People can join late or leave anytime. ZPhone forwards only who is talking and the latest speakers' video, so even big groups stay smooth.</p></details>
@@ -285,7 +285,7 @@ section[id]{scroll-margin-top:74px}
   </div>
 </footer>
 <script>
-document.getElementById('theme').onclick=function(){var h=document.documentElement;h.dataset.theme=h.dataset.theme==='light'?'dark':'light';localStorage.setItem('zp-theme',h.dataset.theme);document.getElementById('tc').content=h.dataset.theme==='light'?'#f4f6fc':'#070a1f'};
+document.getElementById('theme').onclick=function(){var h=document.documentElement;h.dataset.theme=h.dataset.theme==='light'?'dark':'light';localStorage.setItem('zp-theme',h.dataset.theme);this.setAttribute('aria-label',h.dataset.theme==='light'?'Switch to dark theme':'Switch to light theme');document.getElementById('tc').content=h.dataset.theme==='light'?'#f4f6fc':'#070a1f'};
 document.querySelectorAll('.copy').forEach(function(b){b.onclick=function(){navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy'},1500)}});
 var dz=document.getElementById('zoom');document.querySelectorAll('.gallery img,.shot-stack img').forEach(function(i){i.onclick=function(){dz.querySelector('img').src=i.src;dz.showModal()}});dz.onclick=function(){dz.close()};
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
