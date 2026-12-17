@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://zphone.zyeemzia.com/img/icon-512.png">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ZPhone","operatingSystem":"Windows 10, Windows 11, Android 5+","applicationCategory":"CommunicationApplication","softwareVersion":"2.7.0","downloadUrl":"https://zphone.zyeemzia.com/download/ZPhone-Setup.exe","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Zyeem Bin Zia","url":"https://zyeem.zyeemzia.com"},"publisher":{"@type":"Organization","name":"ZyeemZia","url":"https://zyeemzia.com"},"image":"https://zphone.zyeemzia.com/img/icon-512.png"}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ZPhone","operatingSystem":"Windows 10, Windows 11, Android 5+","applicationCategory":"CommunicationApplication","softwareVersion":"2.8.0","downloadUrl":"https://zphone.zyeemzia.com/download/ZPhone-Setup.exe","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Zyeem Bin Zia","url":"https://zyeem.zyeemzia.com"},"publisher":{"@type":"Organization","name":"ZyeemZia","url":"https://zyeemzia.com"},"image":"https://zphone.zyeemzia.com/img/icon-512.png"}
 </script>
 <style>
 :root{--bg:#070a1f;--bg2:#0d1333;--card:#121a42;--line:rgba(214,170,72,.22);--text:#eef1ff;--sub:#c7cdeb;--gold:#d6aa48;--gold2:#f0cf7a;--cyan:#40dcff;--green:#22c55e;--r:20px;--shadow:0 20px 60px rgba(0,0,0,.45)}
@@ -38,7 +38,7 @@ nav.top a{color:var(--sub);padding:8px 12px;border-radius:999px;font-size:15px}n
 .dl-mini,.btn.dl-mini{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#141a3a!important;font-weight:700;border-color:transparent}
 @media(max-width:820px){nav.top a.hide{display:none}}
 /* hero */
-.hero{position:relative;padding:84px 0 70px;overflow:hidden}
+.hero{position:relative;padding:44px 0 64px;overflow:hidden}
 .hero:before{content:"";position:absolute;inset:-30% -10% auto;height:120%;background:radial-gradient(600px 380px at 20% 30%,rgba(214,170,72,.22),transparent 70%),radial-gradient(520px 360px at 85% 20%,rgba(64,220,255,.16),transparent 70%);pointer-events:none}
 .hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}
 @media(max-width:920px){.hero .wrap{grid-template-columns:1fr}.shot-stack{max-width:520px;margin:auto}}
@@ -141,6 +141,21 @@ section[id]{scroll-margin-top:74px}
 }
 .os-note{display:none;margin-top:10px;padding:10px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-size:14.5px;color:var(--sub)}
 @media(max-width:640px){.hero .tiny{padding-right:64px}body{padding-bottom:76px}}
+
+.os{width:30px;height:30px;flex:none;color:var(--gold)}
+.gets{display:grid;gap:10px;margin:26px 0 12px;max-width:560px}
+.get{display:flex;align-items:center;gap:14px;padding:12px 14px 12px 18px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--text);transition:transform .15s,box-shadow .15s,border-color .15s}
+.get:hover{text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--gold)}
+.gn{flex:1;min-width:0;line-height:1.35}.gn b{display:block;font-size:17px}.gn small{display:block;font-size:14px;color:var(--sub)}
+.gb{display:inline-flex;align-items:center;gap:8px;flex:none;padding:10px 16px;border-radius:12px;border:1px solid var(--line);font-weight:700;font-size:15px}.gb svg{width:18px;height:18px}
+.get.me{border-color:var(--gold)}.get.me .gb{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#141a3a;border-color:transparent}
+.dl3{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-bottom:16px}
+.get3{display:flex;flex-direction:column;gap:12px}.get3 p{margin:0}.get3 p b{color:var(--text)}.get3 .btn{justify-content:center;padding:14px 16px;font-size:17px}
+.gh{display:flex;align-items:center;gap:14px}.gh h3{margin:0;line-height:1.25}.gh .os{width:38px;height:38px}.ver{color:var(--gold);font-weight:700;font-size:15.5px}
+.nodl{text-align:center;margin:0 auto 24px;max-width:760px}
+@media(max-width:920px){.dl3{grid-template-columns:1fr}}
+@media(max-width:560px){.get{padding:12px;gap:12px}.gb{padding:11px}.gb span{display:none}}
+@media(min-width:921px){#features .grid{grid-template-columns:repeat(3,1fr)}}
 </style>
 <style>.gallery{display:grid;grid-template-columns:2fr 1fr;gap:18px;align-items:start}.gallery img{width:100%;border:1px solid var(--line);box-shadow:var(--shadow);cursor:zoom-in}.gallery .ph{display:grid;grid-template-columns:1fr 1fr;gap:12px}.gallery>img{max-height:none}.gallery .ph img,.shot-stack .float{max-height:none;height:auto;aspect-ratio:9/20;object-fit:cover;border-radius:18px}@media(max-width:820px){.gallery{grid-template-columns:1fr}}
 .steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}.steps .card:before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#141a3a;font-weight:800;margin-bottom:8px}</style>
@@ -150,21 +165,23 @@ section[id]{scroll-margin-top:74px}
 <body>
 <header><div class="wrap">
   <a class="brand" href="/"><img src="/img/icon-192.png" alt="ZPhone logo" width="36" height="36"><span>Z<b>Phone</b></span></a>
-  <nav class="top"><a class="hide" href="#features">Features</a><a class="hide" href="#how">How it works</a><a class="hide" href="#security">Security</a><a class="hide" href="#faq">FAQ</a>
+  <nav class="top" aria-label="Main"><a class="hide" href="#features">Features</a><a class="hide" href="#how">How it works</a><a class="hide" href="#security">Security</a><a class="hide" href="#faq">FAQ</a>
   <a class="btn dl-mini" href="#download">Download</a><button class="tbtn" id="theme" aria-label="Switch light or dark theme" title="Light / dark"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 14.6A8.6 8.6 0 0 1 9.4 3.8a8.6 8.6 0 1 0 10.8 10.8z" fill="currentColor"/></svg></button></nav>
-</div></header>
+</div>
+<nav class="msec" aria-label="Sections"><a href="#features">Features</a><a href="#how">How it works</a><a href="#security">Security</a><a href="#faq">FAQ</a><a href="#download">Download</a></nav>
+</header>
 
 <section class="hero"><div class="wrap">
   <div>
-    <span class="eyebrow">New · ZPhone 2.7.0</span>
+    <span class="eyebrow">Free for Windows &amp; Android · by ZyeemZia</span>
     <h1>Chat and call <span class="g">without internet</span></h1>
-    <p class="lead">ZPhone is a messenger for your PC and Android phones. Send messages, photos, videos, files and voice notes, and make audio and video calls over the same Wi-Fi or a phone/PC hotspot. No server, no account, no data plan. Far apart? ✨ Auto internet connects you across countries, free, and only when you're not nearby.</p>
-    <div class="cta">
-      <a class="btn main" href="/download/ZPhone-Setup.exe" download><svg class="win" viewBox="0 0 24 24" aria-hidden="true" width="17" height="17" fill="currentColor" style="vertical-align:-3px"><path d="M2 4.5 10 3.4v7.8H2zM11 3.3 22 2v9.2H11zM2 12.2h8V20L2 18.9zM11 12.2h11V22l-11-1.5z"/></svg> Windows · 1 MB</a>
-      <a class="btn" href="/download/ZPhone.apk" download>🤖 Android APK · 0.2 MB</a>
+    <p class="lead">ZPhone is a messenger for your PC and Android phones. Send messages, photos, videos, files and voice notes, and make audio and video calls over the same Wi-Fi or a phone/PC hotspot. No account and no data plan. Far apart? Auto internet connects you across countries, free, and only when you're not nearby.</p>
+    <div class="gets" id="gets" aria-label="Downloads">
+      <a class="get me" data-os="win" href="/download/ZPhone-Setup.exe" download><svg class="os" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM11.8 4.3L21 3v8.5h-9.2zM3 12.8h7.5v7L3 18.7zM11.8 12.8H21V21l-9.2-1.3z" fill="currentColor"/></svg><span class="gn"><b>Windows PC</b><small>Version 2.8.0 · 1 MB · Windows 10 and 11</small></span><span class="gb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg><span>Download</span></span></a>
+      <a class="get" data-os="android" href="/download/ZPhone.apk" download><svg class="os" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg><span class="gn"><b>Android phone or tablet</b><small>Version 2.8.0 · 0.2 MB · Android 5 or newer</small></span><span class="gb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg><span>Download</span></span></a>
     </div>
-    <p class="tiny">Free · no ads · end-to-end encrypted · light &amp; dark themes</p>
-    <div class="pills"><span class="pill">💬 1:1 &amp; group chats</span><span class="pill">📞 Audio calls</span><span class="pill">🎥 Video calls</span><span class="pill">👥 Group video calls</span><span class="pill">🌐 Offline &amp; online</span><span class="pill">🖥 Screen sharing</span><span class="pill">❤️ Reactions &amp; replies</span><span class="pill">✏️ Edit &amp; delete</span><span class="pill">🔍 Smart search</span><span class="pill">📌 Pins</span><span class="pill">⏳ Disappearing</span><span class="pill">✨ Auto-update</span><span class="pill">🔴 Call recording</span><span class="pill">🖥 Screen recording</span><span class="pill">📍 Live location</span><span class="pill">🛡️ Group admins</span><span class="pill">🚫 Block</span><span class="pill">↪️ Forward</span><span class="pill">⭐ Starred</span><span class="pill">◎ Status updates</span><span class="pill">🎤 Voice notes</span><span class="pill">📎 Files of any size</span><span class="pill">🔒 PIN / QR pairing</span></div>
+    <p class="tiny">Free, no ads, no account. <a href="#download">Details and checksums</a></p>
+    <div class="pills"><span class="pill">Chats &amp; groups</span><span class="pill">Voice &amp; video calls</span><span class="pill">Screen sharing</span><span class="pill">Files of any size</span><span class="pill">Works offline</span><span class="pill">Encrypted</span><span class="pill">Light &amp; dark</span></div>
   </div>
   <div class="shot-stack"><img src="/img/pc-light.jpg" alt="ZPhone on Windows: a family group chat with a reply, a forwarded photo and a voice note" width="1200" height="940"><img class="float" src="/img/phone-group.jpg" alt="ZPhone on Android" width="540" height="1200" style="width:34%"></div>
 </div></section>
@@ -172,22 +189,25 @@ section[id]{scroll-margin-top:74px}
 <section id="features" class="alt"><div class="wrap">
   <div class="sec-h reveal"><span class="eyebrow">Everything you expect</span><h2>A real messenger that works offline</h2><p>Your messages go straight from device to device. Nothing is stored on anyone's server.</p></div>
   <div class="grid">
-    <div class="card reveal"><div class="ic"><span class="em">💬</span></div><h3>Chats &amp; groups</h3><p>One-to-one and group chats with read receipts (✓ sent, ✓✓ delivered, gold ✓✓ read), typing indicator, full history and search across every chat.</p></div>
-    <div class="card reveal"><div class="ic"><span class="em">📞</span></div><h3>Audio &amp; video calls</h3><p>Clear 16 kHz voice and live camera video straight over your Wi-Fi, with a jitter buffer that smooths out bumps. Mute, camera on/off, switch cameras.</p></div>
-    <div class="card reveal"><div class="ic"><span class="em">📎</span></div><h3>Photos, videos &amp; files</h3><p>Send anything at Wi-Fi speed. Transfers resume where they stopped if the connection drops. Drag files onto the window on PC.</p></div>
-    <div class="card reveal"><div class="ic"><span class="em">🎤</span></div><h3>Voice notes</h3><p>Hold the mic, talk, let go. Plays on every device.</p></div>
-    <div class="card reveal"><div class="ic"><span class="em">📡</span></div><h3>Finds devices by itself</h3><p>Devices on the same Wi-Fi or hotspot appear on their own. Hotspots that hide devices are scanned too. Or type an address.</p></div>
-    <div class="card reveal"><div class="ic"><span class="em">🌐</span></div><h3>Auto internet</h3><p>Far apart? Pair with an invite code and chat or call from anywhere, end-to-end encrypted. Nearby, it goes direct and saves data.</p></div>
+    <div class="card reveal"><div class="ic"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></div><h3>Chats &amp; groups</h3><p>One-to-one and group chats with replies, reactions, polls, pins, read receipts, disappearing messages and search across every chat.</p></div>
+    <div class="card reveal"><div class="ic"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg></div><h3>Voice &amp; video calls</h3><p>Clear voice and live video, straight between your devices nearby. Mute, switch between front and back camera, and record with the other person's OK.</p></div>
+    <div class="card reveal"><div class="ic"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 5a3.5 3.5 0 0 1 0 6.5M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></svg></div><h3>Group calls for everyone <span class="new">New</span></h3><p>Gallery, speaker, multi-speaker, dynamic or immersive view. If the host drops out, someone else takes over, and anyone cut off can join again.</p></div>
+    <div class="card reveal"><div class="ic"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3>Share a window or a file <span class="new">New</span></h3><p>Show one window, or open a PowerPoint, Word or PDF straight from the call. Watch it full screen with the people in a small box you can move.</p></div>
+    <div class="card reveal"><div class="ic"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><rect x="12" y="12" width="6.5" height="4.5" rx="1" fill="currentColor"/></svg></div><h3>Calls that stay with you <span class="new">New</span></h3><p>Minimise ZPhone and the call carries on in a small movable window, on the PC and on the phone, with mute and hang up at hand.</p></div>
+    <div class="card reveal"><div class="ic"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5l-8 8a5 5 0 0 1-7-7l8.5-8.5a3.3 3.3 0 0 1 4.7 4.7L9.7 17.2a1.6 1.6 0 0 1-2.3-2.3L15 7.3"/></svg></div><h3>Send anything <span class="new">New</span></h3><p>Drag in or paste photos, videos, documents or a whole folder, and check them before they go. Transfers resume if the connection drops.</p></div>
+    <div class="card reveal"><div class="ic"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9a14 14 0 0 1 19 0M5.8 12.4a9.4 9.4 0 0 1 12.4 0M9.1 15.8a4.7 4.7 0 0 1 5.8 0"/><circle cx="12" cy="19.2" r="1.6" fill="currentColor" stroke="none"/></svg></div><h3>Finds devices by itself</h3><p>Devices on the same Wi-Fi or hotspot appear on their own. Hotspots that hide devices are scanned too.</p></div>
+    <div class="card reveal"><div class="ic"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div><h3>Auto internet</h3><p>Far apart? Pair with an invite code and chat or call from anywhere, end-to-end encrypted. Nearby, it goes direct and saves data.</p></div>
+    <div class="card reveal"><div class="ic"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.5-5.8M20 3v4.5h-4.5"/></svg></div><h3>Updates itself</h3><p>ZPhone finds new versions by itself and checks each download against this site before installing. Your chats stay.</p></div>
   </div>
 </div></section>
 
 <section id="how"><div class="wrap">
   <div class="sec-h reveal"><span class="eyebrow">How it works</span><h2>Paired in seconds</h2></div>
   <div class="steps">
-    <div class="card reveal"><h3>Install</h3><p>ZPhone on your PC and on your Android phones.</p></div>
-    <div class="card reveal"><h3>Same Wi-Fi</h3><p>Join one Wi-Fi, or turn on a hotspot on a phone or the PC. No internet needed.</p></div>
-    <div class="card reveal"><h3>Pair</h3><p>Tap ＋, pick the device, type the 6-digit PIN it shows. Or scan its QR code with the phone camera.</p></div>
-    <div class="card reveal"><h3>Chat &amp; call</h3><p>Messages sent while a device is away wait and send when it's back.</p></div>
+    <div class="step reveal"><h3>Install</h3><p>ZPhone on your PC and on your Android phones.</p></div>
+    <div class="step reveal"><h3>Same Wi-Fi</h3><p>Join one Wi-Fi, or turn on a hotspot on a phone or the PC. No internet needed.</p></div>
+    <div class="step reveal"><h3>Pair</h3><p>Tap ＋, pick the device, type the 6-digit PIN it shows. Or scan its QR code with the phone camera.</p></div>
+    <div class="step reveal"><h3>Chat &amp; call</h3><p>Messages sent while a device is away wait and send when it's back.</p></div>
   </div>
 </div></section>
 
@@ -206,25 +226,39 @@ section[id]{scroll-margin-top:74px}
 </div></section>
 
 <section class="alt" id="download"><div class="wrap">
-  <div class="sec-h reveal"><span class="eyebrow">Download</span><h2>Get ZPhone 2.7.0</h2><p>Free, no ads, no account. Copyright © ZyeemZia.</p></div>
+  <div class="sec-h reveal"><span class="eyebrow">Download</span><h2>Get ZPhone 2.8.0</h2><p>Windows and Android · 18 December 2026<br>Free, no ads, no account.</p></div>
+  <div class="dl3">
+    <div class="card reveal get3">
+      <div class="gh"><svg class="os" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM11.8 4.3L21 3v8.5h-9.2zM3 12.8h7.5v7L3 18.7zM11.8 12.8H21V21l-9.2-1.3z" fill="currentColor"/></svg><div><h3>Windows PC</h3><span class="ver">Version 2.8.0</span></div></div>
+      <a class="btn main" href="/download/ZPhone-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg> Download · 1 MB</a>
+      <p class="tiny"><b>Works on:</b> Windows 10 and 11. No admin rights needed.</p>
+      <p class="tiny"><b>Install:</b> open ZPhone-Setup.exe. Already have ZPhone? It updates and keeps your chats.</p>
+    </div>
+    <div class="card reveal get3">
+      <div class="gh"><svg class="os" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg><div><h3>Android phone or tablet</h3><span class="ver">Version 2.8.0</span></div></div>
+      <a class="btn main" href="/download/ZPhone.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg> Download · 0.2 MB</a>
+      <p class="tiny"><b>Works on:</b> Android 5 or newer.</p>
+      <p class="tiny"><b>Install:</b> open ZPhone.apk and allow installing from your browser if the phone asks.</p>
+    </div>
+  </div>
+  <p class="tiny nodl">iPhone and Mac: not yet. ZPhone runs on Windows and Android.</p>
   <div class="dl">
     <div class="card reveal">
-      <a class="btn main" href="/download/ZPhone-Setup.exe" download style="width:100%;justify-content:center"><svg class="win" viewBox="0 0 24 24" aria-hidden="true" width="17" height="17" fill="currentColor" style="vertical-align:-3px"><path d="M2 4.5 10 3.4v7.8H2zM11 3.3 22 2v9.2H11zM2 12.2h8V20L2 18.9zM11 12.2h11V22l-11-1.5z"/></svg> ZPhone-Setup.exe · 1 MB</a>
-      <a class="btn" href="/download/ZPhone.apk" download style="width:100%;justify-content:center;margin-top:10px">🤖 ZPhone.apk (Android) · 0.2 MB</a>
-      <table class="spec" style="margin-top:18px">
-        <tr><td>Version</td><td>2.7.0 · 17 December 2026</td></tr>
-        <tr><td>Windows</td><td>Windows 10 and 11 (.NET Framework 4.5+, built in). Installs for you only, no admin needed</td></tr>
-        <tr><td>Android</td><td>Android 5.0 or newer. Allow "install unknown apps" for your browser</td></tr>
+      <h3 style="margin-top:0">Good to know</h3>
+      <table class="spec">
+        <tr><td>Version</td><td>2.8.0 · 18 December 2026</td></tr>
+        <tr><td>Windows installs to</td><td>Your user folder, for you only</td></tr>
         <tr><td>Network</td><td>Same Wi-Fi or hotspot (offline), or the internet (online)</td></tr>
-        <tr><td>SHA-256 (Windows)</td><td><code id="sha">12e34570356451012b5c4e5e7137316aa94bf0890fdcdb11bbf4badf32d4fa06</code><button class="copy" data-copy="sha">Copy</button></td></tr>
-        <tr><td>SHA-256 (Android)</td><td><code id="sha2">1664b0a1118ae6b08b0c668739cba5f01c96d50604236ef1d171a00c3c25ef0a</code><button class="copy" data-copy="sha2">Copy</button></td></tr>
+        <tr><td>SHA-256 (Windows)</td><td><code id="sha">3561c2f26f4389f28ecb8da6b2b97d9b5065b870b784cc05f48d63628c083b0d</code><button class="copy" data-copy="sha">Copy</button></td></tr>
+        <tr><td>SHA-256 (Android)</td><td><code id="sha2">40e6bed81ed05edb5c7554ee14b1ed3287a895b5d5fa26ac179f896021f57ee4</code><button class="copy" data-copy="sha2">Copy</button></td></tr>
       </table>
       <p class="tiny" style="margin-top:14px">Windows SmartScreen may say "Windows protected your PC" for new apps: click <b>More info → Run anyway</b>. If Windows Firewall asks, allow ZPhone on private networks.</p>
     </div>
     <div class="card reveal">
-      <h3 style="margin-top:0">What's new in 2.7.0</h3>
+      <h3 style="margin-top:0">What's new</h3>
       <ul class="changes">
-        <li><details open><summary><b>Stronger group calls</b><span class="v">2.7.0</span></summary><p>Fixed a freeze that could happen on a busy PC during group video calls. Left a group call, or lost your connection? You can see it's still going and join again. If the host leaves, someone else takes over until the host is back, and the host can mute anyone. When someone shares their screen, you see their camera too. Only the host can record a group call, and recording a direct call needs the other person's OK. When a phone starts a group call, your PC now rings instead of joining by itself.</p></details></li>
+        <li><details open><summary><b>Share a window, calls that stay with you</b><span class="v">2.8.0</span></summary><p>On PC, share one window or open a PowerPoint, Word or PDF from the call, with Pause, Change and Stop. A shared screen can fill the whole display, with the people in a small box you can move. On phones, sharing one app now works and your camera stays on. Minimise ZPhone during any call and it carries on in a small movable window, and phones show the call in a notification with mute and hang up. Group calls get gallery, speaker, multi-speaker, dynamic and immersive views, Leave or End for everyone, and anyone cut off can join again. Add a profile picture: it shows when your video is off. Switch between front and back camera. Drag, paste or choose files by kind and check them before sending, and share into ZPhone from other Android apps. Phone photos now always show the right way up, and big calls cope better with a weak network.</p></details></li>
+        <li><details><summary><b>Stronger group calls</b><span class="v">2.7.0</span></summary><p>Fixed a freeze that could happen on a busy PC during group video calls. Left a group call, or lost your connection? You can see it's still going and join again. If the host leaves, someone else takes over until the host is back, and the host can mute anyone. When someone shares their screen, you see their camera too. Only the host can record a group call, and recording a direct call needs the other person's OK. When a phone starts a group call, your PC now rings instead of joining by itself.</p></details></li>
         <li><details><summary><b>Poll and call polish</b><span class="v">2.6.1</span></summary><p>A new poll now shows as "Poll: your question" in Android notifications. Long-press a poll to reply, pin or delete it, like any message. On PC, leaving full screen in a call puts a maximized window back exactly as it was.</p></details></li>
         <li><details><summary><b>Smarter group calls &amp; polls</b><span class="v">2.6.0</span></summary><p>Whoever is talking glows gold. Tap anyone to see them big, and a shared screen moves to the middle by itself: pinch, double-tap or scroll to zoom in, drag to look around. Go full screen with one tap (F11 or double-click on PC). New polls: ask a question, add up to 12 options, allow one or more answers and watch the votes come in live.</p></details></li>
         <li><details><summary><b>Faster, clearer updates</b><span class="v">2.5.6</span></summary><p>ZPhone now finds new versions within 15 minutes. On Android a clear popup asks if you want to update, and after any update both apps tell you the new version once, so a quiet update never leaves you guessing.</p></details></li>
@@ -299,6 +333,7 @@ section[id]{scroll-margin-top:74px}
 document.getElementById('theme').setAttribute('aria-label',document.documentElement.dataset.theme==='light'?'Switch to dark theme':'Switch to light theme');
 document.getElementById('theme').onclick=function(){var h=document.documentElement;h.dataset.theme=h.dataset.theme==='light'?'dark':'light';localStorage.setItem('zp-theme',h.dataset.theme);this.setAttribute('aria-label',h.dataset.theme==='light'?'Switch to dark theme':'Switch to light theme');document.getElementById('tc').content=h.dataset.theme==='light'?'#f4f6fc':'#070a1f'};
 document.querySelectorAll('.copy').forEach(function(b){b.onclick=function(){navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy'},1500)}});
+(function(){var u=navigator.userAgent,o=/Android/i.test(u)?'android':/Windows/i.test(u)?'win':'',g=document.getElementById('gets'),m=g.querySelector('.me'),n=o&&g.querySelector('[data-os='+o+']');if(n&&n!==m){m.classList.remove('me');n.classList.add('me');g.prepend(n)}})();
 var dz=document.getElementById('zoom');document.querySelectorAll('.gallery img,.shot-stack img').forEach(function(i){i.onclick=function(){dz.querySelector('img').src=i.src;dz.showModal()}});dz.onclick=function(){dz.close()};
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
 </script>
