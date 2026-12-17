@@ -159,7 +159,7 @@ section[id]{scroll-margin-top:74px}
     <h1>Chat and call <span class="g">without internet</span></h1>
     <p class="lead">ZPhone is a messenger for your PC and Android phones. Send messages, photos, videos, files and voice notes, and make audio and video calls over the same Wi-Fi or a phone/PC hotspot. No server, no account, no data plan. Far apart? ✨ Auto internet connects you across countries, free, and only when you're not nearby.</p>
     <div class="cta">
-      <a class="btn main" href="/download/ZPhone-Setup.exe" download>🪟 Windows · 0.9 MB</a>
+      <a class="btn main" href="/download/ZPhone-Setup.exe" download><svg class="win" viewBox="0 0 24 24" aria-hidden="true" width="17" height="17" fill="currentColor" style="vertical-align:-3px"><path d="M2 4.5 10 3.4v7.8H2zM11 3.3 22 2v9.2H11zM2 12.2h8V20L2 18.9zM11 12.2h11V22l-11-1.5z"/></svg> Windows · 0.9 MB</a>
       <a class="btn" href="/download/ZPhone.apk" download>🤖 Android APK · 0.2 MB</a>
     </div>
     <p class="tiny">Free · no ads · end-to-end encrypted · light &amp; dark themes</p>
@@ -208,7 +208,7 @@ section[id]{scroll-margin-top:74px}
   <div class="sec-h reveal"><span class="eyebrow">Download</span><h2>Get ZPhone 2.5.1</h2><p>Free, no ads, no account. Copyright © ZyeemZia.</p></div>
   <div class="dl">
     <div class="card reveal">
-      <a class="btn main" href="/download/ZPhone-Setup.exe" download style="width:100%;justify-content:center">🪟 ZPhone-Setup.exe · 0.9 MB</a>
+      <a class="btn main" href="/download/ZPhone-Setup.exe" download style="width:100%;justify-content:center"><svg class="win" viewBox="0 0 24 24" aria-hidden="true" width="17" height="17" fill="currentColor" style="vertical-align:-3px"><path d="M2 4.5 10 3.4v7.8H2zM11 3.3 22 2v9.2H11zM2 12.2h8V20L2 18.9zM11 12.2h11V22l-11-1.5z"/></svg> ZPhone-Setup.exe · 0.9 MB</a>
       <a class="btn" href="/download/ZPhone.apk" download style="width:100%;justify-content:center;margin-top:10px">🤖 ZPhone.apk (Android) · 0.2 MB</a>
       <table class="spec" style="margin-top:18px">
         <tr><td>Version</td><td>2.5.1 · 16 December 2026</td></tr>
@@ -287,6 +287,7 @@ section[id]{scroll-margin-top:74px}
   </div>
 </footer>
 <script>
+document.getElementById('theme').setAttribute('aria-label',document.documentElement.dataset.theme==='light'?'Switch to dark theme':'Switch to light theme');
 document.getElementById('theme').onclick=function(){var h=document.documentElement;h.dataset.theme=h.dataset.theme==='light'?'dark':'light';localStorage.setItem('zp-theme',h.dataset.theme);this.setAttribute('aria-label',h.dataset.theme==='light'?'Switch to dark theme':'Switch to light theme');document.getElementById('tc').content=h.dataset.theme==='light'?'#f4f6fc':'#070a1f'};
 document.querySelectorAll('.copy').forEach(function(b){b.onclick=function(){navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy'},1500)}});
 var dz=document.getElementById('zoom');document.querySelectorAll('.gallery img,.shot-stack img').forEach(function(i){i.onclick=function(){dz.querySelector('img').src=i.src;dz.showModal()}});dz.onclick=function(){dz.close()};
