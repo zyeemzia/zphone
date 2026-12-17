@@ -141,7 +141,7 @@ section[id]{scroll-margin-top:74px}
 }
 .os-note{display:none;margin-top:10px;padding:10px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-size:14.5px;color:var(--sub)}
 </style>
-<style>.gallery{display:grid;grid-template-columns:2fr 1fr;gap:18px;align-items:start}.gallery img{width:100%;border:1px solid var(--line);box-shadow:var(--shadow);cursor:zoom-in}.gallery .ph{display:grid;grid-template-columns:1fr 1fr;gap:12px}.gallery>img{max-height:none}@media(max-width:820px){.gallery{grid-template-columns:1fr}}
+<style>.gallery{display:grid;grid-template-columns:2fr 1fr;gap:18px;align-items:start}.gallery img{width:100%;border:1px solid var(--line);box-shadow:var(--shadow);cursor:zoom-in}.gallery .ph{display:grid;grid-template-columns:1fr 1fr;gap:12px}.gallery>img{max-height:none}.gallery .ph img,.shot-stack .float{max-height:none;height:auto;aspect-ratio:9/20;object-fit:cover;border-radius:18px}@media(max-width:820px){.gallery{grid-template-columns:1fr}}
 .steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}.steps .card:before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#141a3a;font-weight:800;margin-bottom:8px}</style>
 <script>(function(){var t=localStorage.getItem('zp-theme')||'light';document.documentElement.dataset.theme=t;document.getElementById('tc').content=t==='light'?'#f4f6fc':'#070a1f'})()</script>
 <script src="https://ai.zyeemzia.com/widget.js" defer></script>
@@ -165,7 +165,7 @@ section[id]{scroll-margin-top:74px}
     <p class="tiny">Free · no ads · end-to-end encrypted · light &amp; dark themes</p>
     <div class="pills"><span class="pill">💬 1:1 &amp; group chats</span><span class="pill">📞 Audio calls</span><span class="pill">🎥 Video calls</span><span class="pill">👥 Group video calls</span><span class="pill">🌐 Offline &amp; online</span><span class="pill">🖥 Screen sharing</span><span class="pill">❤️ Reactions &amp; replies</span><span class="pill">✏️ Edit &amp; delete</span><span class="pill">🔍 Smart search</span><span class="pill">📌 Pins</span><span class="pill">⏳ Disappearing</span><span class="pill">✨ Auto-update</span><span class="pill">🔴 Call recording</span><span class="pill">🖥 Screen recording</span><span class="pill">📍 Live location</span><span class="pill">🛡️ Group admins</span><span class="pill">🚫 Block</span><span class="pill">↪️ Forward</span><span class="pill">⭐ Starred</span><span class="pill">◎ Status updates</span><span class="pill">🎤 Voice notes</span><span class="pill">📎 Files of any size</span><span class="pill">🔒 PIN / QR pairing</span></div>
   </div>
-  <div class="shot-stack"><img src="/img/pc-light.jpg" alt="ZPhone on Windows: a family group chat with a reply, a forwarded photo and a voice note" width="1200" height="940"><img class="float" src="/img/phone-group.jpg" alt="ZPhone on Android" style="width:34%"></div>
+  <div class="shot-stack"><img src="/img/pc-light.jpg" alt="ZPhone on Windows: a family group chat with a reply, a forwarded photo and a voice note" width="1200" height="940"><img class="float" src="/img/phone-group.jpg" alt="ZPhone on Android" width="540" height="1200" style="width:34%"></div>
 </div></section>
 
 <section id="features" class="alt"><div class="wrap">
@@ -192,7 +192,7 @@ section[id]{scroll-margin-top:74px}
 
 <section class="alt" id="screens"><div class="wrap">
   <div class="sec-h reveal"><span class="eyebrow">Screenshots</span><h2>Light and dark, PC and phone</h2></div>
-  <div class="gallery reveal"><img src="/img/pc-dark.jpg" alt="ZPhone on Windows, dark theme" width="1200" height="940" loading="lazy"><div class="ph"><img src="/img/phone-list.jpg" alt="ZPhone chats and status updates on Android" loading="lazy"><img src="/img/phone-group.jpg" alt="A family group chat on Android" loading="lazy"></div></div>
+  <div class="gallery reveal"><img src="/img/pc-dark.jpg" alt="ZPhone on Windows, dark theme" width="1200" height="940" loading="lazy"><div class="ph"><img src="/img/phone-list.jpg" alt="ZPhone chats and status updates on Android" width="540" height="1200" loading="lazy"><img src="/img/phone-group.jpg" alt="A family group chat on Android" width="540" height="1200" loading="lazy"></div></div>
 </div></section>
 
 <section id="security"><div class="wrap">
@@ -287,7 +287,7 @@ section[id]{scroll-margin-top:74px}
   </div>
 </footer>
 <script>
-document.getElementById('theme').onclick=function(){var h=document.documentElement;h.dataset.theme=h.dataset.theme==='light'?'dark':'light';localStorage.setItem('zp-theme',h.dataset.theme);this.setAttribute('aria-label',h.dataset.theme==='light'?'Switch to dark theme':'Switch to light theme');document.getElementById('tc').content=h.dataset.theme==='light'?'#f4f6fc':'#070a1f'};document.getElementById('theme').setAttribute('aria-label',document.documentElement.dataset.theme==='light'?'Switch to dark theme':'Switch to light theme');
+document.getElementById('theme').onclick=function(){var h=document.documentElement;h.dataset.theme=h.dataset.theme==='light'?'dark':'light';localStorage.setItem('zp-theme',h.dataset.theme);this.setAttribute('aria-label',h.dataset.theme==='light'?'Switch to dark theme':'Switch to light theme');document.getElementById('tc').content=h.dataset.theme==='light'?'#f4f6fc':'#070a1f'};
 document.querySelectorAll('.copy').forEach(function(b){b.onclick=function(){navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy'},1500)}});
 var dz=document.getElementById('zoom');document.querySelectorAll('.gallery img,.shot-stack img').forEach(function(i){i.onclick=function(){dz.querySelector('img').src=i.src;dz.showModal()}});dz.onclick=function(){dz.close()};
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
