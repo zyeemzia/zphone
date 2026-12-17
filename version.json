@@ -1,11 +1,11 @@
 {
- "version": "2.6.1",
+ "version": "2.7.0",
  "url": "https://zphone.zyeemzia.com/download/ZPhone-Setup.exe",
- "sha256": "caacc9106c706e4c1ffed9c364c586d1959063e8be19a2ce2e978f4074b593a2",
- "size": 943616,
+ "sha256": "12e34570356451012b5c4e5e7137316aa94bf0890fdcdb11bbf4badf32d4fa06",
+ "size": 1001984,
  "apk": "https://zphone.zyeemzia.com/download/ZPhone.apk",
- "apk_sha256": "226ac6de7531f4443a6d9f9d5d193aa86f2dd81d1f54114e2a275fbf34d637a3",
- "notes": "Poll and call polish",
+ "apk_sha256": "1664b0a1118ae6b08b0c668739cba5f01c96d50604236ef1d171a00c3c25ef0a",
+ "notes": "Stronger group calls",
  "page": "https://zphone.zyeemzia.com/#download",
  "copyright": "Copyright © ZyeemZia"
 }
