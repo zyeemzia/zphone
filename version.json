@@ -1,11 +1,11 @@
 {
- "version": "2.8.0",
+ "version": "2.8.1",
  "url": "https://zphone.zyeemzia.com/download/ZPhone-Setup.exe",
- "sha256": "3561c2f26f4389f28ecb8da6b2b97d9b5065b870b784cc05f48d63628c083b0d",
- "size": 1082368,
+ "sha256": "d1d2e8ed44b4b4a7caf6fb98d2507dce7ae81a9e0b15692d138a7a5666c69974",
+ "size": 1100288,
  "apk": "https://zphone.zyeemzia.com/download/ZPhone.apk",
- "apk_sha256": "40e6bed81ed05edb5c7554ee14b1ed3287a895b5d5fa26ac179f896021f57ee4",
- "notes": "Share a window, calls that stay with you",
+ "apk_sha256": "4b28a00d4e250e1cdef7643e3d33a5ba0ab9587cd6d1cfddc46450390816a2f5",
+ "notes": "Select many, photo albums",
  "page": "https://zphone.zyeemzia.com/#download",
  "copyright": "Copyright © ZyeemZia"
 }
