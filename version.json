@@ -1,11 +1,11 @@
 {
- "version": "2.8.1",
+ "version": "2.8.2",
  "url": "https://zphone.zyeemzia.com/download/ZPhone-Setup.exe",
- "sha256": "d1d2e8ed44b4b4a7caf6fb98d2507dce7ae81a9e0b15692d138a7a5666c69974",
+ "sha256": "1d1327aa71170577919c9a92034fa84288808d37a3d1067ed59a998fb63b3f1a",
  "size": 1100288,
  "apk": "https://zphone.zyeemzia.com/download/ZPhone.apk",
- "apk_sha256": "4b28a00d4e250e1cdef7643e3d33a5ba0ab9587cd6d1cfddc46450390816a2f5",
- "notes": "Select many, photo albums",
+ "apk_sha256": "a4f3124fe262b22c170c4abd1aabe97a9bec0c1facdbfc4954e079d77d4387dc",
+ "notes": "Right order, bigger icons",
  "page": "https://zphone.zyeemzia.com/#download",
  "copyright": "Copyright © ZyeemZia"
 }
